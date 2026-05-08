@@ -1,115 +1,62 @@
 <!DOCTYPE html>
-<html xmlns:th="http://www.thymeleaf.org">
+</div>
+</section>
 
-<head>
+<!-- POPULAR CAKES -->
+<section class="popular-cakes" id="cakes">
+    <h2>Our Popular Cakes</h2>
 
-    <title>Our Cakes</title>
+    <div class="cake-container">
 
-    <!-- Google Font -->
-    <link rel="preconnect"
-          href="https://fonts.googleapis.com">
+        <div class="cake-card">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=1200&auto=format&fit=crop" alt="Chocolate Cake">
+            <h3>Chocolate Cake</h3>
+            <p>$25</p>
+            <button>Order Now</button>
+        </div>
 
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossorigin>
+        <div class="cake-card">
+            <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?q=80&w=1200&auto=format&fit=crop" alt="Strawberry Cake">
+            <h3>Strawberry Cake</h3>
+            <p>$30</p>
+            <button>Order Now</button>
+        </div>
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-          rel="stylesheet">
-
-    <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-          rel="stylesheet">
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet"
-          th:href="@{/css/style.css}">
-
-</head>
-
-<body>
-
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-
-    <div class="container">
-
-        <a class="navbar-brand"
-           href="/">
-
-            Sweet Bakery
-
-        </a>
-
-    </div>
-
-</nav>
-
-<div class="container py-5">
-
-    <h1 class="text-center mb-5 fw-bold">
-        Our Delicious Cakes
-    </h1>
-
-    <div class="row">
-
-        <div class="col-md-4 mb-4"
-             th:each="cake : ${cakes}">
-
-            <div class="card shadow h-100">
-
-                <img th:src="${cake.imageUrl}"
-                     class="card-img-top"
-                     alt="Cake Image">
-
-                <div class="card-body d-flex flex-column">
-
-                    <h4 class="card-title"
-                        th:text="${cake.cakeName}">
-                    </h4>
-
-                    <p>
-
-                        Flavor:
-                        <span th:text="${cake.flavor}"></span>
-
-                    </p>
-
-                    <p class="price-text">
-
-                        Rs.
-                        <span th:text="${cake.price}"></span>
-
-                    </p>
-
-                    <p class="card-text"
-                       th:text="${cake.description}">
-                    </p>
-
-                    <button class="btn order-btn mt-auto">
-
-                        Add to Cart
-
-                    </button>
-
-                </div>
-
-            </div>
-
+        <div class="cake-card">
+            <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?q=80&w=1200&auto=format&fit=crop" alt="Vanilla Cake">
+            <h3>Vanilla Cake</h3>
+            <p>$22</p>
+            <button>Order Now</button>
         </div>
 
     </div>
+</section>
 
-</div>
+<!-- ABOUT -->
+<section class="about" id="about">
+    <div class="about-content">
+        <h2>About Sweet Bakery</h2>
 
-<footer class="bg-dark text-white text-center py-3">
+        <p>
+            Sweet Bakery is your trusted online cake ordering platform.
+            We create beautiful and delicious cakes for birthdays,
+            weddings, anniversaries, and special occasions.
+        </p>
+    </div>
+</section>
 
-    <p class="mb-0">
-        © 2026 Sweet Bakery
-    </p>
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
 
+    <p>Email: sweetbakery@gmail.com</p>
+    <p>Phone: +94 77 123 4567</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Sweet Bakery | All Rights Reserved</p>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
 </body>
-
 </html>
