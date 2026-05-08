@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<div class="col-md-4 mb-4"
+     th:each="cake : ${cakes}">
+
+    <div class="card shadow h-100">
+
+        <img th:src="${cake.imageUrl}"
+             class="card-img-top">
+
+        <div class="card-body d-flex flex-column">
+
+            <h4 class="card-title"
+                th:text="${cake.cakeName}">
+            </h4>
+
+            <p>
+                Flavor:
+                <span th:text="${cake.flavor}"></span>
+            </p>
+
+            <p class="price-text">
+                Rs.
+                <span th:text="${cake.price}"></span>
+            </p>
+
+            <p class="card-text"
+               th:text="${cake.description}">
+            </p>
+
+            <button class="btn order-btn mt-auto">
+                Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer class="text-center mt-5">
+
+    <p class="mb-0">
+        © 2026 Sweet Bakery
+    </p>
+
+</footer>
+
+</body>
+</html>
